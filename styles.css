@@ -52,9 +52,12 @@ h1 { font-family: var(--serif); font-size: clamp(74px, 9.2vw, 126px); font-weigh
 .hero-grid { display: grid; grid-template-columns: 1.55fr 1fr; gap: 12%; }
 .hero-lead { font-size: 26px; line-height: 1.5; letter-spacing: -.025em; }
 .hero-description { color: var(--muted); margin-top: 20px; max-width: 540px; font-size: 17px; line-height: 1.85; }
-.hero-actions { display: flex; align-items: center; gap: 30px; margin-top: 30px; }
+.hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 20px 30px; margin-top: 30px; }
+.hero-contact-actions { display: flex; align-items: center; gap: 24px; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 28px; padding: 13px 20px; border: 1px solid var(--ink); background: var(--ink); color: var(--white); font-size: 15px; transition: background .2s, color .2s; }
 .button:hover { color: var(--ink); background: transparent; }
+.button-outline { color: var(--ink); background: transparent; }
+.button-outline:hover { color: var(--white); background: var(--ink); }
 .text-link { font-size: 15px; padding: 8px 0; border-bottom: 1px solid var(--line); }
 .text-link span { margin-left: 12px; }
 .text-link:hover { border-color: var(--ink); }

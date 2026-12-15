@@ -34,6 +34,7 @@ styles.css     Typography, layout, and responsive styles
 script.js      Navigation and email-copy interaction
 favicon.svg    Site favicon
 .nojekyll      Static serving on GitHub Pages
+assets/        Public internship resume PDF
 ```
 
 ## Hosting
